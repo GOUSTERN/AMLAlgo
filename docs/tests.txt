@@ -1,0 +1,367 @@
+configuration:
+
+#define GREY
+// #define UNORDERED_MAP
+// #define DEBUG
+#define SOURCE_ID_COUNT 5
+// #define CUSTOM_GRAPH
+
+from_id = 1;
+to_id = 500;
+nodes = 1000000;
+edges = 1500000;
+layers = 5000;
+gaussian_epsilon = 2.0;
+noise_nodes = 1000000;
+noise_edges = 1000000;
+amount = 1000000000000;
+seeds = { 42, 966, 1 };
+
+ouput:
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 246803, 301533, 1, 246803, 301533,
+Time elapsed for algorithm: 2203 ms
+Memoty used for algorithm: 1144 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for algorithm: 2337 ms
+Memoty used for algorithm: 1118 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 403107, 1, 403107, 1, 403107,
+Time elapsed for algorithm: 2393 ms
+Memoty used for algorithm: 1089 Mb
+
+
+  std::vector<uint32_t> seeds = {42, 966, 1};
+
+  for (int i = 0; i < 3; i++) {
+    GenConfig conf;
+    conf.from_id = 1;
+    conf.to_id = 500;
+    conf.nodes = 100000;
+    conf.edges = 150000;
+    conf.layers = 400;
+    conf.gaussian_epsilon = 2.0;
+    conf.noise_nodes = 100000;
+    conf.noise_edges = 100000;
+    conf.amount = 1000000000000;
+    conf.seed = seeds[i];
+
+Generating the graph:
+max in edges: 13, nodes: 200000, edges: 250000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for the algorithm: 240 ms
+Memory used for the algorithm: 143 Mb
+Generating the graph:
+max in edges: 13, nodes: 200000, edges: 250000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for the algorithm: 236 ms
+Memory used for the algorithm: 140 Mb
+Generating the graph:
+max in edges: 12, nodes: 200000, edges: 250000
+Starting the algo:
+Nodes that can be reached: 126934, 1, 126934, 1, 126934,
+Time elapsed for the algorithm: 234 ms
+Memory used for the algorithm: 139 Mb
+
+from_id = 1;
+to_id = 500;
+nodes = 10000;
+edges = 15000;
+layers = 50;
+gaussian_epsilon = 2.0;
+noise_nodes = 10000;
+noise_edges = 10000;
+amount = 1000000000000;
+seed = {42, 966, 1};
+
+Generating the graph:
+max in edges: 10, nodes: 20000, edges: 25000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for algorithm: 21 ms
+Memoty used for algorithm: 12 Mb
+Generating the graph:
+max in edges: 10, nodes: 20000, edges: 25000
+Starting the algo:
+Nodes that can be reached: 2728, 1, 2728, 1, 2728,
+Time elapsed for algorithm: 20 ms
+Memoty used for algorithm: 11 Mb
+Generating the graph:
+max in edges: 10, nodes: 20000, edges: 25000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for algorithm: 21 ms
+Memoty used for algorithm: 12 Mb
+
+from_id = 1;
+to_id = 50;
+nodes = 1000;
+edges = 1500;
+layers = 100;
+gaussian_epsilon = 2.0;
+noise_nodes = 1000;
+noise_edges = 1000;
+amount = 1000000000000;
+seed = {42, 966, 1};
+
+Generating the graph:
+max in edges: 8, nodes: 2000, edges: 2500
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for the algorithm: 2 ms
+Memory used for the algorithm: 1 Mb
+Generating the graph:
+max in edges: 8, nodes: 2000, edges: 2500
+Starting the algo:
+Nodes that can be reached: 909, 1, 909, 1, 909,
+Time elapsed for the algorithm: 2 ms
+Memory used for the algorithm: 2 Mb
+Generating the graph:
+max in edges: 7, nodes: 2000, edges: 2500
+Starting the algo:
+Nodes that can be reached: 229, 1, 229, 1, 229,
+Time elapsed for the algorithm: 2 ms
+Memory used for the algorithm: 1 Mb
+
+cutom input:
+9 9
+6 3 15
+7 3 15
+7 4 10
+5 4 25
+4 1 15
+4 2 10
+1 0 15
+2 0 10
+3 1 15
+0 25
+
+// #define GREY
+// #define UNORDERED_MAP
+#define DEBUG
+#define SOURCE_ID_COUNT 5
+#define CUSTOM_GRAPH
+
+[DEBUG] Starting alg for node 0 with amount 25
+[DEBUG]  -> pushing node 0 to Q at 0
+[DEBUG] Processing Q: node 0, t_amount 25, M 0
+[DEBUG] Node 0 can be reached
+[DEBUG] M updated: 2 (ones: 2, minus_m: 0)
+[DEBUG] processing edges of: node 0, mask 0x3
+[DEBUG]  -> prev node 1: new t_amount=15, minus_m=1
+[DEBUG]  -> node 1 reached 0 out_edges
+[DEBUG]  -> pushing node 1 to Q at 1
+[DEBUG]  -> prev node 2: new t_amount=10, minus_m=1
+[DEBUG]  -> node 2 reached 0 out_edges
+[DEBUG]  -> pushing node 2 to Q at 2
+[DEBUG] Processing Q: node 1, t_amount 15, M 2
+[DEBUG] Branching: node 1, amount 15, masks count: 2
+[DEBUG]  - Push mask: 0x1
+[DEBUG] M updated: 2 (ones: 1, minus_m: 1)
+[DEBUG] processing edges of: node 1, mask 0x2
+[DEBUG]  -> prev node 3: new t_amount=15, minus_m=1
+[DEBUG]  -> node 3 reached 0 out_edges
+[DEBUG]  -> pushing node 3 to Q at 3
+[DEBUG] Processing Q: node 2, t_amount 10, M 2
+[DEBUG] M updated: 2 (ones: 1, minus_m: 1)
+[DEBUG] processing edges of: node 2, mask 0x1
+[DEBUG]  -> prev node 4: new t_amount=10, minus_m=1
+[DEBUG]  -> node 4 reached 0 out_edges
+[DEBUG]  -> pushing node 4 to Q at 4
+[DEBUG] Processing Q: node 3, t_amount 15, M 2
+[DEBUG] Branching: node 3, amount 15, masks count: 2
+[DEBUG]  - Push mask: 0x1
+[DEBUG] M updated: 2 (ones: 1, minus_m: 1)
+[DEBUG] processing edges of: node 3, mask 0x2
+[DEBUG]  -> node 6 reached 0 out_edges
+[DEBUG]  -> pushing node 6 to Q at 5
+[DEBUG]  -> prev node 7: new t_amount=15, minus_m=1
+[DEBUG] Processing Q: node 4, t_amount 10, M 2
+[DEBUG] M updated: 2 (ones: 1, minus_m: 1)
+[DEBUG] processing edges of: node 4, mask 0x1
+[DEBUG]  -> prev node 7: new t_amount=25, minus_m=2
+[DEBUG]  -> node 7 reached 0 out_edges
+[DEBUG]  -> pushing node 7 to Q at 6
+[DEBUG]  -> node 5 reached 0 out_edges
+[DEBUG]  -> pushing node 5 to Q at 7
+[DEBUG] Processing Q: node 6, t_amount 0, M 2
+[DEBUG] M updated: 2 (ones: 0, minus_m: 0)
+[DEBUG] processing edges of: node 6, mask 0x0
+[DEBUG] Processing Q: node 7, t_amount 25, M 2
+[DEBUG] Node 7 can be reached
+[DEBUG] Dead end at node 7
+[DEBUG] Popped brunch: node 3, mask 0x1, q_range [3, 5]
+[DEBUG] Undo node 3 (mask 0x2)
+[DEBUG] Undo node 4 (mask 0x1)
+[DEBUG] Undo node 6 (mask 0x0)
+[DEBUG] Undo node 7 (mask 0x0)
+[DEBUG] M updated: 2 (ones: 1, saved_M: 2, minus_M: 1)
+[DEBUG] insert in q_bottom node from branch: node 3, mask 0x1
+[DEBUG] processing edges of: node 3, mask 0x1
+[DEBUG]  -> prev node 6: new t_amount=15, minus_m=1
+[DEBUG]  -> node 6 reached 0 out_edges
+[DEBUG]  -> pushing node 6 to Q at 5
+[DEBUG] new branche q_top: 6, q_bottom 4
+[DEBUG] Processing Q: node 4, t_amount 10, M 2
+[DEBUG] M updated: 2 (ones: 1, minus_m: 1)
+[DEBUG] processing edges of: node 4, mask 0x1
+[DEBUG]  -> prev node 7: new t_amount=10, minus_m=1
+[DEBUG]  -> node 7 reached 0 out_edges
+[DEBUG]  -> pushing node 7 to Q at 6
+[DEBUG]  -> node 5 reached 0 out_edges
+[DEBUG]  -> pushing node 5 to Q at 7
+[DEBUG] Processing Q: node 6, t_amount 15, M 2
+[DEBUG] Dead end at node 6
+[DEBUG] Popped brunch: node 1, mask 0x1, q_range [1, 3]
+[DEBUG] Undo node 1 (mask 0x2)
+[DEBUG] Undo node 2 (mask 0x1)
+[DEBUG] Undo node 3 (mask 0x1)
+[DEBUG] Undo node 4 (mask 0x1)
+[DEBUG] Undo node 6 (mask 0x0)
+[DEBUG] M updated: 2 (ones: 1, saved_M: 2, minus_M: 1)
+[DEBUG] insert in q_bottom node from branch: node 1, mask 0x1
+[DEBUG] processing edges of: node 1, mask 0x1
+[DEBUG]  -> prev node 4: new t_amount=15, minus_m=1
+[DEBUG]  -> node 3 reached 0 out_edges
+[DEBUG]  -> pushing node 3 to Q at 3
+[DEBUG] new branche q_top: 4, q_bottom 2
+[DEBUG] Processing Q: node 2, t_amount 10, M 2
+[DEBUG] M updated: 2 (ones: 1, minus_m: 1)
+[DEBUG] processing edges of: node 2, mask 0x1
+[DEBUG]  -> prev node 4: new t_amount=25, minus_m=2
+[DEBUG]  -> node 4 reached 0 out_edges
+[DEBUG]  -> pushing node 4 to Q at 4
+[DEBUG] Processing Q: node 3, t_amount 0, M 2
+[DEBUG] M updated: 2 (ones: 0, minus_m: 0)
+[DEBUG] processing edges of: node 3, mask 0x0
+[DEBUG]  -> node 6 reached 0 out_edges
+[DEBUG]  -> pushing node 6 to Q at 5
+[DEBUG] Processing Q: node 4, t_amount 25, M 2
+[DEBUG] Node 4 can be reached
+[DEBUG] M updated: 1 (ones: 1, minus_m: 2)
+[DEBUG] processing edges of: node 4, mask 0x2
+[DEBUG]  -> node 7 reached 0 out_edges
+[DEBUG]  -> pushing node 7 to Q at 6
+[DEBUG]  -> prev node 5: new t_amount=25, minus_m=1
+[DEBUG]  -> node 5 reached 0 out_edges
+[DEBUG]  -> pushing node 5 to Q at 7
+[DEBUG] Processing Q: node 6, t_amount 0, M 1
+[DEBUG] M updated: 1 (ones: 0, minus_m: 0)
+[DEBUG] processing edges of: node 6, mask 0x0
+[DEBUG] Processing Q: node 7, t_amount 0, M 1
+[DEBUG] M updated: 1 (ones: 0, minus_m: 0)
+[DEBUG] processing edges of: node 7, mask 0x0
+[DEBUG] Processing Q: node 5, t_amount 25, M 1
+[DEBUG] Node 5 can be reached
+[DEBUG] Dead end at node 5
+[DEBUG] Brunches is empty
+Nodes that can be reached: 7, 4, 5,
+Time elapsed for the algorithm: 4 ms
+Memory used for the algorithm: <1 Mb
+
+6 -> 3
+7 -> 3
+7 -> 4
+5 -> 4
+4 -> 1
+4 -> 2
+1 -> 0
+2 -> 0
+3 -> 1
+
+#define GREY
+// #define UNORDERED_MAP
+
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 246803, 301533, 1, 246803, 301533,
+Time elapsed for the algorithm: 2209 ms
+Memory used for the algorithm: 1144 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for the algorithm: 2348 ms
+Memory used for the algorithm: 1118 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 403107, 1, 403107, 1, 403107,
+Time elapsed for the algorithm: 2373 ms
+Memory used for the algorithm: 1088 Mb
+
+// #define GREY
+// #define UNORDERED_MAP
+
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 246803, 301533, 1, 246803, 301533,
+Time elapsed for the algorithm: 2309 ms
+Memory used for the algorithm: 1145 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for the algorithm: 2436 ms
+Memory used for the algorithm: 1144 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 403107, 1, 403107, 1, 403107,
+Time elapsed for the algorithm: 2440 ms
+Memory used for the algorithm: 1150 Mb
+
+// #define GREY
+#define UNORDERED_MAP
+
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 246803, 301533, 1, 246803, 301533,
+Time elapsed for the algorithm: 2457 ms
+Memory used for the algorithm: 1415 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 1, 1, 1, 1, 1,
+Time elapsed for the algorithm: 2755 ms
+Memory used for the algorithm: 1395 Mb
+Generating the graph:
+max in edges: 15, nodes: 2000000, edges: 2500000
+Starting the algo:
+Nodes that can be reached: 403107, 1, 403107, 1, 403107,
+Time elapsed for the algorithm: 2678 ms
+Memory used for the algorithm: 1358 Mb
+
+
+
+
+Generating the graph:
+max in edges: 12, nodes: 10001000, edges: 10001500
+Starting the algo:
+Nodes that can be reached: 1,
+Time elapsed for the algorithm: 1 ms
+Memory used for the algorithm: 1 Mb
+Generating the graph:
+max in edges: 11, nodes: 10001000, edges: 10001500
+Starting the algo:
+Nodes that can be reached: 1, 1,
+Time elapsed for the algorithm: 2 ms
+Memory used for the algorithm: 1 Mb
+Generating the graph:
+max in edges: 11, nodes: 10001000, edges: 10001500
+Starting the algo:
+Nodes that can be reached: 1, 1,
+Time elapsed for the algorithm: 3 ms
+Memory used for the algorithm: 1 Mb
